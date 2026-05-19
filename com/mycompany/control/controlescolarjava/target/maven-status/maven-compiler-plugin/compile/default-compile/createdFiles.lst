@@ -1,0 +1,10 @@
+modelos\Materia.class
+modelos\Calificacion.class
+modelos\Carrera.class
+modelos\Estudiante.class
+dao\CalificacionDAO.class
+com\mycompany\control\controlescolarjava\ControlEscolarJava.class
+dao\EstudianteDAO.class
+dao\CarreraDAO.class
+dao\MateriaDAO.class
+conexion\ConexionBD.class
